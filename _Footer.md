@@ -1,0 +1,1 @@
+**cloudflare-edge-hardening** (Alpha) · Python 3.10+ · MIT License &copy; 2026 Andrew Paolucci · [titanhold.ca](https://titanhold.ca) · [Repository](https://github.com/TitanHold/cloudflare-edge-hardening) · [Security Policy](https://github.com/TitanHold/cloudflare-edge-hardening/blob/main/SECURITY.md)
